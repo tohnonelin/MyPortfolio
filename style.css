@@ -12,6 +12,10 @@
     margin:0;
     padding:0
 }
+.profile-pic{
+    object-fit:cover;
+    object-position:center;
+}
 body{
     background:var(--bg);
     color:var(--text);
