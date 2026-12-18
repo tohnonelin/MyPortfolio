@@ -1,6 +1,6 @@
 :root{
-    --bg:#24243A;
-    --panel:#18252B;
+    --bg:#18252B;
+    --panel:#24243A;
     --panel2:#252527;
     --line:#38383b;
     --text:#f4f4f5;
@@ -82,6 +82,7 @@ hr{
 
 a{
     color:var(--text);
+    text-decoration:none;
 }
 .contact-icon{
     width:28px;
