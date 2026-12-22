@@ -90,43 +90,40 @@ button { font: inherit; }
 .hello p{
   margin: 0;
   font-size: 30px;
-  
+  align-items: center;
 }
 .hello img{
   width: 80px;
   height: 80px;
 }
-.collage { 
-  width: 100%; 
-  max-width: 470px; 
-  height: 440px; 
-  margin: auto; 
-  position: relative; 
+.collage {
+    width: 100%;
+    max-width: 470px;
+    height: 440px;
+    margin: auto;
+    position: relative;
 }
+
 .collage-photo {
-  height: 100%;
-  padding: 8px;
-  background: white;
-  border-radius: 22px;
-  box-shadow: 0 13px 35px rgba(89, 62, 132, 0.18);
+    display: block;
+    height: 100%;
+    padding: 8px;
+    background: white;
+    border-radius: 22px;
+    box-shadow: 0 13px 35px rgba(89, 62, 132, 0.18);
+    object-fit: cover;
+    border: 0;
 }
-.collage-photo img { 
-  width: 100%; 
-  height: 100%; 
-  display: block; 
-  object-fit: cover; 
-  border-radius: 15px; 
-}
-.main-photo { 
-  z-index: 2; 
-  width: 66%; 
-  height: 355px; 
-  top: 40px; 
-  left: 7%; 
-  transform: rotate(-5deg); 
-}
-.main-photo img { 
-  object-position: center top; 
+
+/* Main profile photo */
+.main-photo {
+    z-index: 2;
+    width: 66%;
+    height: 355px;
+    top: 40px;
+    left: 7%;
+    transform: rotate(-5deg);
+    object-position: center top;
 }
 .photo-caption { 
   position: absolute; 
@@ -294,6 +291,20 @@ button { font: inherit; }
   grid-template-columns: 1.2fr 1fr; 
   gap: 20px; 
 }
+.myanmar-photos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-top: 15px;
+    max-width: 100%;
+}
+.myanmar-photos img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+}
 .panel interests{
   display: grid; 
   grid-template-columns: 1.2fr 1fr; 
@@ -438,7 +449,8 @@ button { font: inherit; }
   overflow: hidden; 
 }
 .project-preview img { 
-  width: 100%; height: 100%; 
+  width: 100%; 
+  height: 350px; 
   min-height: 250px; 
   object-fit: cover; 
   display: block; 
@@ -577,4 +589,46 @@ body.dark-mode {
   .main-photo { height: 250px; }
   .hero-copy h1 { font-size: 36px; }
   .skills-grid { grid-template-columns: 1fr; }
+}
+@media screen and (max-width: 768px) {
+
+.collage {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: 360px !important;
+    margin: 0 auto !important;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.collage > span {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+}
+
+.collage .collage-photo {
+    width: 220px !important;
+    max-width: 75% !important;
+    height: 300px !important;
+    position: relative !important;
+    top: auto !important;
+    left: auto !important;
+    transform: none !important;
+    display: block;
+    box-sizing: border-box;
+    object-fit: cover;
+    margin: 0 auto !important;
+}
+}
+@media screen and (max-width: 768px) {
+.myanmar-photos {
+grid-template-columns: repeat(3, 1fr);
+gap: 6px;
+}
+
+.myanmar-photos img {
+    height: 120px;
+}
 }
